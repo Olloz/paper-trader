@@ -1,6 +1,6 @@
 {
-  "id": "2026-11-28T19:06Z",
-  "created": 1795892800,
-  "summary": "Trader-news on BTC/ETH/SOL/INJ shows only generic headlines (BoJ stablecoin study, long-term price targets, Strategy -42%) with no fresh catalyst; every crypto 15m/1h trend is down and round-trip costs ~0.9%, so staying flat. Stocks/UK/commodities shut; SEC-based skills skipped (no SEC_USER_AGENT).",
+  "id": "2026-11-28T20:06Z",
+  "created": 1795896377,
+  "summary": "Trader-news on BTC/ETH/SOL/INJ/FET shows only stale generic headlines (BoJ stablecoins, ATH price targets, Strategy -42%), no fresh catalyst; all crypto 15m trends are down and ~0.9% round-trip cost outweighs ~0.7-1.4% hourly ATR, so staying flat. Other markets shut; SEC skills skipped (no SEC_USER_AGENT).",
   "orders": []
 }
