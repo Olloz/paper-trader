@@ -1,6 +1,6 @@
 {
-  "id": "2026-11-29T05:10Z",
-  "created": 1795928796,
-  "summary": "Trader-news on BTC/ETH/SOL/LINK/FET showed only the same stale items (Binance SAFU, Chainlink 24/7 feeds, Fidelity LINK ETF S-1), nothing fresh; nearly all crypto 15m/1h trends are down and ~0.9% round-trip cost exceeds hourly ATR, so staying flat. Other markets shut; SEC skills skipped (no SEC_USER_AGENT).",
+  "id": "2026-11-29T06:10Z",
+  "created": 1795932411,
+  "summary": "Trader-news on BTC/ETH/SOL/LINK/FET found only one opinion piece (Jordi Visser deflation/BTC), no catalyst. 1h trends are down almost everywhere (LINK RSI 82 overbought) and ~0.9% round-trip cost exceeds hourly ATR, so staying flat. Other markets shut; SEC skills skipped (no SEC_USER_AGENT).",
   "orders": []
 }
