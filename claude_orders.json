@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-27T07:05Z",
-  "created": 1798355177,
-  "summary": "trader-news on BTC/ETH/UNI/SOL shows only the same bearish headlines (rate outlook, liquidity worries, Treasury yields at year-end highs); stocks/UK/commodities shut and SEC skills skipped (no SEC_USER_AGENT). Most crypto 15m/1h trends are down, so staying in cash as ~0.9% round-trip costs outweigh any edge.",
+  "id": "2026-12-27T08:05Z",
+  "created": 1798358755,
+  "summary": "trader-news on BTC/ETH/UNI/SOL shows only the same bearish headlines (rate outlook, liquidity worries, Treasury yields near year-end highs); stocks/UK/commodities shut and SEC skills skipped (no SEC_USER_AGENT). BTC/ETH are up on 15m/1h but RSI ~70 on a quiet Sunday, so no edge over ~0.9% round-trip costs: staying in cash.",
   "orders": []
 }
