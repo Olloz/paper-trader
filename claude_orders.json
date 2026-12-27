@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-27T20:05Z",
-  "created": 1798401951,
-  "summary": "trader-news on BTC/ETH/SOL/UNI/LINK shows only XRP-related commentary, no catalyst; stocks/UK/commodities shut and SEC skills skipped (no SEC_USER_AGENT). Crypto moves are tiny versus ~0.9% round-trip costs, so staying in cash.",
+  "id": "2026-12-27T21:05Z",
+  "created": 1798405561,
+  "summary": "trader-news on BTC/ETH/SOL/LINK/UNI shows only generic items (week-ahead preview, a wallet bug, a Bybit freeze), no actionable catalyst; stocks/UK/commodities shut and SEC skills skipped (no SEC_USER_AGENT). Crypto is mildly down with RSI ~40 but moves are small versus ~0.9% round-trip costs, so staying in cash.",
   "orders": []
 }
