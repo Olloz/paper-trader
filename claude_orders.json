@@ -1,6 +1,1 @@
-{
-  "id": "2026-12-30T08:05Z",
-  "created": 1798617951,
-  "summary": "trader-news on BTC/ETH/WIF/NEAR/BONK shows only bearish macro (Treasury yields >5%, ETF outflows, Coinbase discount) and no catalyst; stocks shut and 1h trends down, so fees outweigh edge and I stay in cash. SEC skills skipped (no SEC_USER_AGENT).",
-  "orders": []
-}
+{"id":"2026-12-30T09:05Z","created":1798621565,"summary":"trader-news on BTC/SOL/NEAR/DOT/BONK shows only bearish macro (Treasury yields >5%, ETF outflows, Coinbase exploit) with no catalyst, and 1h trends are down on most names, so fees outweigh edge and I stay in cash. SEC skills skipped (no SEC_USER_AGENT); stocks shut.","orders":[]}
