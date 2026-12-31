@@ -1,8 +1,6 @@
 {
-  "id": "2026-12-31T17:05Z",
-  "created": 1798736762,
-  "summary": "Crypto is deeply oversold (RSI 14-29, 1h trend still up) with year-end relief headlines on BTC/ETH from trader-news and no fresh bad catalyst, so I take one modest ETH bounce long. Stocks are mostly weak with no edge; SEC skills skipped (no SEC_USER_AGENT).",
-  "orders": [
-    {"action": "open", "symbol": "ETH", "side": "long", "stop_pct": 2.5, "target_pct": 5, "size_pct": 15, "reason": "RSI 23 oversold, 1h trend up, year-end relief; tight stop"}
-  ]
+  "id": "2026-12-31T18:05Z",
+  "created": 1798740354,
+  "summary": "Holding the ETH bounce long: trader-news shows only year-end BTC relief headlines and nothing new on holdings or candidates; crypto stays oversold (RSI 21-31) but 15m trends are down, and NVDA/stocks carry AI-spending risk headlines, so no new edge after fees. SEC skills skipped (no SEC_USER_AGENT).",
+  "orders": []
 }
